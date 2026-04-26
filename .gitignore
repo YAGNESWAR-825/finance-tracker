@@ -1,0 +1,26 @@
+# Create .gitignore file
+echo # Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Database
+*.db
+finance.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+backups/
+*.bak > .gitignore
